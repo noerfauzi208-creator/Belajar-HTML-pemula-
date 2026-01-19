@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title> My Kuis Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>📝 Kuis Online Office</h1>
+<div id="timer">⏱️ Waktu: 120 detik</div>
+
+<form id="quizForm">
+
+<div class="question">
+    <p>1. HTML digunakan untuk?</p>
+    <label><input type="radio" name="q1" value="a"> Styling</label><br>
+    <label><input type="radio" name="q1" value="b"> Struktur web</label><br>
+    <label><input type="radio" name="q1" value="c"> Database</label><br>
+    <label><input type="radio" name="q1" value="d"> Server</label>
+</div>
+
+<div class="question">
+    <p>2. CSS berfungsi untuk?</p>
+    <label><input type="radio" name="q2" value="a"> Logika</label><br>
+    <label><input type="radio" name="q2" value="b"> Struktur</label><br>
+    <label><input type="radio" name="q2" value="c"> Tampilan</label><br>
+    <label><input type="radio" name="q2" value="d"> Database</label>
+</div>
+
+<div class="question">
+    <p>3. JavaScript digunakan untuk?</p>
+    <label><input type="radio" name="q3" value="a"> Styling</label><br>
+    <label><input type="radio" name="q3" value="b"> Interaksi</label><br>
+    <label><input type="radio" name="q3" value="c"> Database</label><br>
+    <label><input type="radio" name="q3" value="d"> Hosting</label>
+</div>
+
+<div class="question">
+    <p>4. Tag untuk membuat link?</p>
+    <label><input type="radio" name="q4" value="a"> &lt;div&gt;</label><br>
+    <label><input type="radio" name="q4" value="b"> &lt;p&gt;</label><br>
+    <label><input type="radio" name="q4" value="c"> &lt;a&gt;</label><br>
+    <label><input type="radio" name="q4" value="d"> &lt;span&gt;</label>
+</div>
+
+<div class="question">
+    <p>5. DOM adalah?</p>
+    <label><input type="radio" name="q5" value="a"> Bahasa pemrograman</label><br>
+    <label><input type="radio" name="q5" value="b"> Struktur HTML</label><br>
+    <label><input type="radio" name="q5" value="c"> Model objek dokumen</label><br>
+    <label><input type="radio" name="q5" value="d"> Database</label>
+</div>
+
+<button type="button" onclick="cekJawaban()">Kirim Jawaban</button>
+<button type="button" onclick="ulangKuis()">Ulangi Kuis</button>
+
+</form>
+
+<div id="hasil"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
